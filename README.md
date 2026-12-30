@@ -12,7 +12,7 @@ Ce que fait le skill :
 
 ## Installation
 
-Téléchargez le dossier `seo-local-concurrence/` (il contient `SKILL.md`), compressez-le en `.zip` et ajoutez-le dans Claude : Paramètres > Capacités > Skills.
+Téléchargez le dossier `seo-local-concurrence/` (il contient `SKILL.md`), compressez-le en `.zip`, puis ajoutez-le comme skill dans Claude (voir la documentation de Claude sur les skills).
 
 ## Exemple d'utilisation
 
