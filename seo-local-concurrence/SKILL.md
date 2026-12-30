@@ -1,6 +1,6 @@
 ---
 name: seo-local-concurrence
-description: Audit SEO local face aux concurrents sur un mot-clé (ex. « installation vidéosurveillance la réunion »), plan d'action, mise en ligne sur WordPress, fiche Google et note d'évaluation sévère.
+description: Audit SEO local face aux concurrents sur un mot-clé (ex. « installation vidéosurveillance la réunion »), recherche des mots-clés cherchés sur Google et absents du site, plan d'action, mise en ligne WordPress, fiche Google et note sévère.
 ---
 
 # SEO local face à la concurrence
@@ -8,6 +8,25 @@ description: Audit SEO local face aux concurrents sur un mot-clé (ex. « instal
 Méthode suivie pour sectem-pro.com sur « installation vidéosurveillance la réunion ». Elle s'applique à tout site d'entreprise locale et à tout mot-clé « métier + lieu ».
 
 Toujours répondre en français. Être franc et sévère : pas d'encouragements, des faits mesurés.
+
+## 0. Recherche de mots-clés (site au choix de l'utilisateur)
+
+Objectif : savoir ce que les gens tapent vraiment sur Google, et quels mots-clés les concurrents travaillent alors que le site n'en parle pas.
+
+1. **Inventaire du site** : lire le plan du site (wp-sitemap.xml ou sitemap.xml), puis pour chaque page (lue sans être connecté) relever titre, H1, H2 et les expressions de 2 à 4 mots les plus fréquentes. Résultat : la liste des sujets que le site couvre déjà.
+2. **Mots-clés recherchés sur Google**, par ordre de fiabilité :
+   - **Google Search Console** du site, si l'utilisateur y a accès : les requêtes réelles, avec impressions, clics et position. C'est la meilleure source.
+   - **Planificateur de mots-clés Google Ads** dans Chrome (compte de l'utilisateur) : volumes mensuels et concurrence pour le lieu choisi (ex. La Réunion). Partir de 5 à 10 mots-clés « métier + lieu ».
+   - **Suggestions de Google** dans Chrome : saisie semi-automatique, « Autres questions posées », « Recherches associées » en bas de page, pour chaque mot-clé principal.
+   - Sans aucune de ces sources : le dire, et classer les mots-clés « probable / à vérifier » sans inventer de volume.
+3. **Mots-clés des concurrents** : pour chaque concurrent, lire son plan du site et relever titres, H1, H2 et adresses de pages. En tirer les expressions « métier », « métier + ville », « problème client » (prix, autorisation, cyclone…).
+4. **Écart** : un mot-clé est « absent » s'il n'apparaît dans aucun titre, H1 ou H2 du site, et « faible » s'il n'est que dans le texte. Ne jamais le compter présent sur la seule base du menu ou du pied de page.
+5. **Livrable** : un tableau trié par priorité, une ligne par mot-clé :
+
+| Mot-clé | Volume mensuel (source) | Concurrents qui le ciblent | Présence sur le site | Page à créer ou à modifier |
+| --- | --- | --- | --- | --- |
+
+   Priorité = volume élevé, intention d'achat (installation, prix, devis, installateur) et au moins 2 concurrents qui le ciblent. Regrouper les variantes proches sur une seule page plutôt qu'une page par variante.
 
 ## 1. Comparatif concurrents
 
@@ -70,3 +89,5 @@ Ajouter un onglet « Note d'évaluation » au document. Note sur 10 par critère
 
 - Pages par ville copiées en changeant seulement le nom : pénalisées. Chaque page doit avoir des chantiers réels de la commune.
 - Ce qui fait vraiment monter (chantiers réels, avis Google, liens) dépend de l'utilisateur : demander photos et infos de chantiers plutôt que d'inventer.
+
+successfully downloaded text file (SHA: e12916984f70130706e1217946ec99216f244bca)
